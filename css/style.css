@@ -1,38 +1,173 @@
 
-/* Simple homepage layout */
+/* Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
 
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #222;
+  background: #fff;
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Page title */
 .site-header {
-  justify-content: center;
-  border-bottom: none;
-  padding: 35px 20px 15px;
+  text-align: center;
+  padding: 35px 20px 25px;
 }
 
 .site-header h1 {
-  font-size: 32px;
-  margin: 0;
-  text-align: center;
+  font-size: 34px;
+  font-weight: 600;
 }
 
+/* Main sections */
 .section {
-  padding-top: 35px;
-  padding-bottom: 45px;
+  max-width: 900px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 35px 25px 55px;
 }
 
 .section-heading {
-  margin-bottom: 20px;
+  text-align: center;
+  margin-bottom: 25px;
 }
 
+.section-heading h2 {
+  font-size: 25px;
+  font-weight: 600;
+}
+
+/* Simulation list */
+.simulation-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.simulation-card {
+  display: block;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  background: #fff;
+}
+
+.simulation-card h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 10px 0 5px;
+}
+
+.simulation-card p {
+  color: #555;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.card-topline {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 12px;
+  color: #666;
+}
+
+.topic-tag {
+  font-weight: 600;
+}
+
+.status-available {
+  color: #32734b;
+}
+
+.status-developing {
+  color: #777;
+}
+
+.card-link {
+  color: #315f91;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.available-card:hover {
+  border-color: #315f91;
+}
+
+/* Resources */
 .resources-section {
-  background: #ffffff;
-  border-top: 1px solid #eeeeee;
+  background: #f7f7f7;
+  padding: 45px 20px 55px;
+}
+
+.resources-inner {
+  max-width: 850px;
+  margin: 0 auto;
 }
 
 .resource-grid {
-  max-width: 750px;
-  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
 }
 
-.simulation-grid {
-  max-width: 750px;
-  margin: 0 auto;
+.resource-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 18px;
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  border-radius: 4px;
+}
+
+.resource-card strong {
+  display: block;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.resource-card small {
+  display: block;
+  color: #666;
+  font-size: 13px;
+}
+
+.resource-arrow {
+  color: #315f91;
+}
+
+.resource-card:hover {
+  border-color: #315f91;
+}
+
+/* Mobile layout */
+@media (max-width: 600px) {
+  .site-header h1 {
+    font-size: 28px;
+  }
+
+  .simulation-grid,
+  .resource-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section {
+    padding-left: 18px;
+    padding-right: 18px;
+  }
 }
