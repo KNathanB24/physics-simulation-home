@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Interactive physics simulations and classroom resources for students and teachers.">
+  <title>Physics Simulations | Explore Physics</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Physics Simulations home">
+      <span class="brand-mark" aria-hidden="true">Φ</span>
+      <span>Physics <strong>Simulations</strong></span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#simulations">Simulations</a>
+      <a href="#teacher-resources">Teacher Resources</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">LEARN BY EXPLORING</p>
+        <h1>Physics makes more sense when you can <span>see it in action.</span></h1>
+        <p class="hero-description">
+          Explore interactive simulations, experiment with variables, and build
+          an intuition for the physical world.
+        </p>
+        <a class="primary-button" href="#simulations">Explore simulations <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="orbit orbit-three"></div>
+        <div class="orbit-center"></div>
+        <span class="orbit-dot dot-one"></span>
+        <span class="orbit-dot dot-two"></span>
+        <span class="orbit-dot dot-three"></span>
+        <span class="formula formula-one">F = ma</span>
+        <span class="formula formula-two">v = Δx / Δt</span>
+        <span class="formula formula-three">E = mc²</span>
+      </div>
+    </section>
+
+    <section class="section simulation-section" id="simulations">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">THE SIMULATION LIBRARY</p>
+          <h2>Explore a physics topic</h2>
+          <p class="section-intro">Choose a simulation to investigate concepts at your own pace.</p>
+        </div>
+        <span class="section-count">01 AVAILABLE</span>
+      </div>
+
+      <div class="simulation-grid">
+        <a class="simulation-card available-card" href="simulations/kinematics.html">
+          <div class="card-visual kinematics-visual" aria-hidden="true">
+            <span class="visual-axis axis-x"></span>
+            <span class="visual-axis axis-y"></span>
+            <span class="trajectory"></span>
+            <span class="projectile"></span>
+            <span class="visual-label">x(t), y(t)</span>
+          </div>
+          <div class="card-content">
+            <div class="card-topline">
+              <span class="topic-tag">MECHANICS</span>
+              <span class="status status-available">Available</span>
+            </div>
+            <h3>Kinematics Simulator</h3>
+            <p>Explore motion, velocity, acceleration, and projectile trajectories.</p>
+            <span class="card-link">Open simulation <span aria-hidden="true">↗</span></span>
+          </div>
+        </a>
+
+        <article class="simulation-card developing-card" aria-label="Shell's Law Simulator, in development">
+          <div class="card-visual shell-visual" aria-hidden="true">
+            <span class="shell shell-outer"></span>
+            <span class="shell shell-inner"></span>
+            <span class="shell-point"></span>
+            <span class="shell-line"></span>
+            <span class="visual-label">E = ?</span>
+          </div>
+          <div class="card-content">
+            <div class="card-topline">
+              <span class="topic-tag">FIELDS</span>
+              <span class="status status-developing">In development</span>
+            </div>
+            <h3>Shell's Law Simulator</h3>
+            <p>Investigate how fields behave inside and outside a spherical shell.</p>
+            <span class="card-note">More information coming soon</span>
+          </div>
+        </article>
+
+        <article class="simulation-card developing-card" aria-label="Pendulum Simulator, in development">
+          <div class="card-visual pendulum-visual" aria-hidden="true">
+            <span class="pendulum-support"></span>
+            <span class="pendulum-string"></span>
+            <span class="pendulum-bob"></span>
+            <span class="pendulum-arc"></span>
+            <span class="visual-label">T = 2π√(L/g)</span>
+          </div>
+          <div class="card-content">
+            <div class="card-topline">
+              <span class="topic-tag">OSCILLATIONS</span>
+              <span class="status status-developing">In development</span>
+            </div>
+            <h3>Pendulum Simulator</h3>
+            <p>Explore period, length, gravity, and the motion of a pendulum.</p>
+            <span class="card-note">More information coming soon</span>
+          </div>
+        </article>
+
+        <article class="future-card">
+          <span class="plus-icon" aria-hidden="true">＋</span>
+          <h3>More topics are on the way</h3>
+          <p>New simulations will be added as the library grows.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="resources-section" id="teacher-resources">
+      <div class="section resources-inner">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">FOR THE CLASSROOM</p>
+            <h2>Teacher resources</h2>
+            <p class="section-intro">Materials designed to help bring each simulation into the classroom.</p>
+          </div>
+        </div>
+        <div class="resource-grid">
+          <a class="resource-card" href="resources/worksheets.html">
+            <span class="resource-icon" aria-hidden="true">▤</span>
+            <span><strong>Worksheets</strong><small>Guided activities and student handouts</small></span>
+            <span class="resource-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="resource-card" href="resources/homework.html">
+            <span class="resource-icon" aria-hidden="true">✎</span>
+            <span><strong>Homework</strong><small>Practice problems and assignments</small></span>
+            <span class="resource-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="resource-card" href="resources/lesson-plans.html">
+            <span class="resource-icon" aria-hidden="true">▣</span>
+            <span><strong>Lesson plans</strong><small>Ideas for using simulations in instruction</small></span>
+            <span class="resource-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="resource-card" href="resources/teacher-guides.html">
+            <span class="resource-icon" aria-hidden="true">⌘</span>
+            <span><strong>Teacher guides</strong><small>Background, instructions, and teaching tips</small></span>
+            <span class="resource-arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+        <p class="resource-footnote">Classroom materials will be added as they are developed.</p>
+      </div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="about-content">
+        <p class="eyebrow">ABOUT THIS PROJECT</p>
+        <h2>Making physics interactive and approachable.</h2>
+        <p>
+          This project is a growing collection of browser-based physics simulations
+          and classroom resources for middle school, high school, and early college learners.
+          The goal is to make abstract ideas easier to investigate through experimentation.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">Φ</span>
+      <span>Physics <strong>Simulations</strong></span>
+    </a>
+    <p>Interactive tools for exploring the physical world.</p>
+    <span class="copyright">© <span id="year"></span> Physics Simulations</span>
+  </footer>
+</body>
+</html>
